@@ -1,0 +1,5 @@
+metadata_version: 1
+name: Release Pipeline Public API - Branches - Git Clone
+description: Test
+authors:
+- name: Eden
